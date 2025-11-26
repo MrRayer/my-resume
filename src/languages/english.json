@@ -1,0 +1,15 @@
+{
+    "navbarTitle": "My Resume",
+    "navButtonHome": "Home",
+    "navButtonContact": "Contact",
+    "navButtonFormalEducation": "Formal Education",
+    "navButtonExperience": "Experience",
+    "navButtonProjects": "Projects",
+    "navButtonTools": "Tools",
+    "homepageTitle": "Homepage",
+    "contactTitle": "Contact",
+    "formalEducationTitle": "Formal Education",
+    "experienceTitle": "Experience",
+    "projectsTitle": "Projects",
+    "toolsTitle": "Tools"
+}

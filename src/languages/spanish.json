@@ -1,0 +1,15 @@
+{
+    "navbarTitle": "Mi Currículum",
+    "navButtonHome": "Inicio",
+    "navButtonContact": "Contacto",
+    "navButtonFormalEducation": "Educación Formal",
+    "navButtonExperience": "Experiencia",
+    "navButtonProjects": "Proyectos",
+    "navButtonTools": "Herramientas",
+    "homepageTitle": "Inicio",
+    "contactTitle": "Contacto",
+    "formalEducationTitle": "Educación Formal",
+    "experienceTitle": "Experiencia",
+    "projectsTitle": "Proyectos",
+    "toolsTitle": "Herramientas"
+}
